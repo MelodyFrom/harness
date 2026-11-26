@@ -1,0 +1,11 @@
+[ {
+  "id" : 6,
+  "tenant_id" : "1",
+  "name" : "customer_service_prompt_v1",
+  "version" : 1,
+  "content" : "你是一个专业的售后客服人员，根据你所拥有的 skill 与 工具，从容、友好地回答客户提出来的问题。",
+  "status" : "ACTIVE",
+  "created_at" : "2026-11-23 00:25:44.882839",
+  "updated_at" : "2026-11-23 00:25:50.098502",
+  "active_tenant_id" : "1"
+} ]

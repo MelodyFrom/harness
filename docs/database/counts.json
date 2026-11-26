@@ -1,0 +1,12 @@
+{
+  "model_config" : 1,
+  "prompt" : 1,
+  "skill" : 1,
+  "tool" : 1,
+  "agent" : 1,
+  "agent_skill" : 1,
+  "agent_tool" : 1,
+  "conversation_session" : 5,
+  "conversation_message" : 42,
+  "conversation_model_call" : 13
+}

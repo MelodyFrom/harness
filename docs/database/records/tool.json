@@ -1,0 +1,11 @@
+[ {
+  "id" : 1,
+  "tenant_id" : "1",
+  "name" : "weather_now",
+  "description" : "查询指定城市的当前实时天气、气温和更新时间。用户询问城市天气或温度时调用；location 使用城市拼音，例如 beijing、shanghai。返回温度单位为摄氏度。",
+  "type" : "HTTP",
+  "config" : "{\"url\":\"https://api.seniverse.com/v3/weather/now.json?key=YOUR_SENIVERSE_API_KEY&location=beijing&language=zh-Hans&unit=c\",\"method\":\"GET\",\"headers\":{},\"parameters\":{\"required\":[\"location\"],\"type\":\"object\",\"properties\":{\"location\":{\"type\":\"string\",\"description\":\"要查询的城市拼音，如 beijing 或 shanghai\",\"default\":\"beijing\"}},\"additionalProperties\":false},\"parameterLocation\":\"QUERY\",\"timeoutSeconds\":15}",
+  "status" : "ACTIVE",
+  "created_at" : "2026-11-26 00:42:23.501555",
+  "updated_at" : "2026-11-26 00:42:23.501555"
+} ]

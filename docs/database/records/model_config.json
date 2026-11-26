@@ -1,0 +1,13 @@
+[ {
+  "id" : 2,
+  "tenant_id" : "1",
+  "name" : "DeepSeek-V4.1-Flash-1017",
+  "provider" : "deepseek",
+  "model_name" : "deepseek-flash",
+  "endpoint" : "https://api.deepseek.com/chat/completions",
+  "api_key" : "YOUR_MODEL_API_KEY",
+  "parameters" : "{\"temperature\": 0.7}",
+  "status" : "ACTIVE",
+  "created_at" : "2026-11-08 23:12:34.465689",
+  "updated_at" : "2026-11-08 23:46:03.381186"
+} ]

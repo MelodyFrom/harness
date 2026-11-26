@@ -1,0 +1,11 @@
+[ {
+  "id" : 2,
+  "tenant_id" : "1",
+  "name" : "客服 agent",
+  "description" : "客服 agent",
+  "active_prompt_id" : 6,
+  "active_model_config_id" : 2,
+  "status" : "ACTIVE",
+  "created_at" : "2026-11-23 01:09:35.033770",
+  "updated_at" : "2026-11-23 01:09:35.033770"
+} ]
